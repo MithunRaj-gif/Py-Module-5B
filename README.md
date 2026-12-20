@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+## MITHUN RAJ P(26006102)
 # 1. NumPy Program: Column-wise Sorting of a 2D Array
 
 ## 🎯 Aim
